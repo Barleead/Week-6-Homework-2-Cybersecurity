@@ -1,0 +1,5 @@
+Loaded 1000 login records.
+Failed logins: 522
+Successful logins:  478
+Internal ips: 3
+External ips: 997
